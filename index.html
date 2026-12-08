@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲一久久一久久一 | 亚洲风味生活方式品牌官网</title>
+<meta name="description" content="亚洲一久久一久久一是一个专注亚洲风味茶饮与生活好物的品牌，以长期主义工艺连接城市日常，提供茶饮、香氛与在地生活体验。">
+<meta name="keywords" content="亚洲一久久一久久一,亚洲风味茶饮,生活好物,在地体验,东方生活方式">
+<meta name="author" content="亚洲一久久一久久一">
+<meta property="og:title" content="亚洲一久久一久久一 | 亚洲风味生活方式品牌">
+<meta property="og:description" content="从一杯茶开始，亚洲一久久一久久一用长久工艺连接城市与山野，分享可日常的东方生活方式。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6b5c;
+  --brand-deep:#083d35;
+  --brand-light:#d8efe8;
+  --accent:#e0913c;
+  --accent-soft:#fbe9d3;
+  --ink:#17262b;
+  --ink-soft:#4a5d63;
+  --line:#dfe7e5;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(15,107,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{margin:0;line-height:1.3;letter-spacing:.5px;}
+p{margin:0 0 1em;}
+.container{width:min(92%,var(--maxw));margin:0 auto;}
+
+/* 顶部 */
+.topbar{
+  background:var(--brand-deep);
+  color:#dff2ec;
+  font-size:.82rem;
+  letter-spacing:1px;
+}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;gap:1rem;flex-wrap:wrap;}
+.topbar span{opacity:.88;}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.06rem;color:var(--brand-deep);}
+.brand .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#28a58c,#0f6b5c 70%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+  flex:none;
+}
+nav.mainnav ul{display:flex;gap:1.6rem;font-size:.94rem;}
+nav.mainnav a{position:relative;padding:.2rem 0;color:var(--ink-soft);transition:color .25s;}
+nav.mainnav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .28s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{color:var(--brand-deep);}
+nav.mainnav a:hover::after,nav.mainnav a:focus-visible::after{width:100%;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .9rem;}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.85rem;width:130px;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;cursor:pointer;transition:background .25s,transform .2s;
+  font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep);transform:translateY(-1px);}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);transition:.3s;}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#e9f6f1 0%,#f5f9f8 45%,#fdf1e2 100%);
+  padding:4.2rem 0 4.8rem;
+}
+.hero::before{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(15,107,92,.16),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--brand);
+  background:var(--brand-light);padding:.3rem 1rem;border-radius:999px;margin-bottom:1.2rem;font-weight:600;
+}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem);font-weight:800;color:var(--brand-deep);margin-bottom:1rem;}
+h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.04rem;color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.78rem 1.7rem;
+  font-weight:600;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:26px;box-shadow:0 24px 50px rgba(8,61,53,.22);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-soft);border-left:4px solid var(--accent);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.05rem;}
+
+/* 通用 section */
+section{padding:4.2rem 0;scroll-margin-top:78px;}
+.section-head{max-width:44em;margin-bottom:2.4rem;}
+.section-head .tag{font-size:.78rem;letter-spacing:3px;color:var(--accent);font-weight:700;}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--brand-deep);margin:.4rem 0 .7rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* 特色卡片 */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.feature-card{
+  background:var(--card);border-radius:var(--radius);padding:1.9rem 1.6rem;border:1px solid var(--line);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent;}
+.feature-card .no{
+  width:46px;height:46px;border-radius:14px;background:var(--accent-soft);color:#a9601b;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;margin-bottom:1.1rem;
+}
+.feature-card h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:.5rem;}
+.feature-card p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* 产品筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1.15rem;font-size:.86rem;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand);}
+.filter-bar button.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.product-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;
+}
+.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.product-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e7f2ef;}
+.product-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
+.product-card:hover .thumb img{transform:scale(1.06);}
+.product-body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1;}
+.product-body h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.45rem;}
+.product-body p{font-size:.9rem;color:var(--ink-soft);flex:1;margin-bottom:1rem;}
+.product-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;}
+.product-meta .price{color:var(--accent);font-weight:700;font-size:1rem;}
+.mini-tag{background:var(--brand-light);color:var(--brand);padding:.15rem .6rem;border-radius:999px;font-size:.75rem;}
+.empty-msg{display:none;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* 工艺/数据 */
+.craft{background:linear-gradient(160deg,#083d35,#0f6b5c);color:#eaf7f3;}
+.craft .section-head h2{color:#fff;}
+.craft .section-head .tag{color:#f0bd82;}
+.craft .section-head p{color:#bfe0d7;}
+.craft-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:2.6rem;align-items:center;}
+.craft-figure img{border-radius:22px;aspect-ratio:5/4;object-fit:cover;box-shadow:0 20px 44px rgba(0,0,0,.28);}
+.craft-list li{
+  padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.16);display:flex;gap:1rem;align-items:flex-start;
+}
+.craft-list li:last-child{border-bottom:0;}
+.craft-list .k{font-weight:800;color:#f0bd82;font-size:1.2rem;flex:none;width:3.2rem;letter-spacing:.5px;}
+.craft-list h3{font-size:1rem;color:#fff;margin-bottom:.2rem;}
+.craft-list p{font-size:.9rem;color:#bcdcd3;margin:0;}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;}
+.stat{background:rgba(255,255,255,.08);border-radius:14px;padding:1.2rem 1rem;text-align:center;border:1px solid rgba(255,255,255,.14);}
+.stat b{display:block;font-size:1.7rem;color:#fff;font-weight:800;}
+.stat span{font-size:.8rem;color:#aed3c9;letter-spacing:1px;}
+
+/* 故事 */
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.8rem;align-items:center;}
+.story-grid img{border-radius:22px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow);}
+.story-grid .txt p{color:var(--ink-soft);}
+blockquote{
+  margin:1.4rem 0;padding:1rem 1.3rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--brand-deep);font-weight:600;font-size:.95rem;
+}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.news-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.5rem;
+  transition:transform .3s,box-shadow .3s;position:relative;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.news-date{font-size:.76rem;letter-spacing:2px;color:var(--accent);font-weight:700;}
+.news-card h3{font-size:1rem;color:var(--brand-deep);margin:.5rem 0 .55rem;}
+.news-card p{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem;}
+.actions{display:flex;gap:1rem;font-size:.82rem;color:var(--ink-soft);}
+.actions button{
+  background:none;border:0;cursor:pointer;font-family:inherit;font-size:.82rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .1rem;transition:color .2s;border-radius:6px;
+}
+.actions button:hover{color:var(--brand);}
+.actions button.liked{color:#d9534f;font-weight:700;}
+.actions button.saved{color:var(--accent);font-weight:700;}
+
+/* FAQ */
+.faq-list{max-width:52em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.1rem 1.3rem;cursor:pointer;
+  font-family:inherit;font-size:.97rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .25s;
+}
+.faq-q:hover{background:#f3faf8;}
+.faq-q .plus{font-size:1.2rem;color:var(--accent);transition:transform .3s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.3rem 1.15rem;margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 联系/CTA */
+.cta{
+  background:linear-gradient(120deg,#fdf1e2,#e9f6f1);
+  border-radius:26px;padding:3rem 2.2rem;text-align:center;border:1px solid var(--line);
+}
+.cta h2{color:var(--brand-deep);font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.8rem;}
+.cta p{color:var(--ink-soft);max-width:38em;margin:0 auto 1.6rem;}
+.cta .btn-primary{background:var(--accent);}
+.cta .btn-primary:hover{background:#c77a26;}
+
+/* 页脚 */
+footer{background:var(--brand-deep);color:#bcdcd3;padding:3.4rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:1px;}
+.foot-brand .brand{color:#fff;margin-bottom:.8rem;}
+.foot-brand p{font-size:.86rem;color:#a8ccc2;margin:0;}
+footer ul li{margin-bottom:.5rem;}
+footer ul a{color:#bcdcd3;transition:color .2s;}
+footer ul a:hover{color:#f0bd82;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb8ae;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:.3s;z-index:60;display:flex;align-items:center;justify-content:center;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:rgba(8,61,53,.95);color:#eaf7f3;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.35s;z-index:80;white-space:nowrap;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(8,38,33,.55);display:flex;align-items:center;justify-content:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .3s;z-index:90;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:2rem 1.8rem;position:relative;
+  transform:translateY(14px);transition:transform .3s;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal.show .modal-box{transform:translateY(0);}
+.modal-box h3{color:var(--brand-deep);font-size:1.15rem;margin-bottom:.6rem;}
+.modal-box p{font-size:.9rem;color:var(--ink-soft);}
+.modal-box .close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.3rem;cursor:pointer;
+  color:var(--ink-soft);line-height:1;padding:.3rem;border-radius:8px;
+}
+.modal-box .close:hover{color:var(--brand);}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.9rem;margin:.35rem 0 .9rem;outline:0;transition:border-color .2s;
+}
+.modal-box input:focus,.modal-box textarea:focus{border-color:var(--brand);}
+.modal-box textarea{min-height:90px;resize:vertical;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.craft-grid,.story-grid{grid-template-columns:1fr;gap:2rem;}
+  .feature-grid,.product-grid,.news-grid{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-figure img{aspect-ratio:16/9;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  nav.mainnav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 14px 24px rgba(8,61,53,.08);
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:0;}
+  nav.mainnav li a{display:block;padding:.8rem 5%;border-bottom:1px solid var(--line);}
+  nav.mainnav li:last-child a{border-bottom:0;}
+  .burger{display:flex;}
+  .nav-wrap{position:relative;}
+  .search-box input{width:96px;}
+  .hero{padding:2.8rem 0 3.4rem;}
+  .feature-grid,.product-grid,.news-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .topbar .container{justify-content:center;text-align:center;}
+  section{padding:3rem 0;}
+  .cta{padding:2rem 1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>亚洲一久久一久久一 · 以长久之心，做日常之味</span>
+    <span>城市茶室 · 山野原叶 · 生活好物</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="亚洲一久久一久久一 首页">
+      <span class="dot" aria-hidden="true"></span>
+      亚洲一久久一久久一
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#philosophy">品牌理念</a></li>
+        <li><a href="#selection">风味选物</a></li>
+        <li><a href="#craft">长久工艺</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#journal">品牌志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索风味 / 资讯" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">ORIENTAL · SLOW · DAILY</span>
+        <h1 id="hero-title">亚洲一久久一久久一</h1>
+        <p class="lead">亚洲一久久一久久一是一个以亚洲风味为根的生活方式品牌。我们相信好味道需要时间，好生活需要耐心——从一杯原叶茶、一罐手作酱，到一场山野里的茶席，把“久”字写进城市日常的每一天。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">探索风味选物</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=80" alt="亚洲一久久一久久一的手冲茶席，木质桌面与陶壶盛着原叶茶" loading="eager" width="1000" height="750">
+        <div class="hero-badge">
+          <strong>12 年</strong>
+          持续打磨一杯日常之茶
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="philosophy" aria-labelledby="philosophy-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">BRAND PHILOSOPHY</span>
+        <h2 id="philosophy-title">把“久”做成一种可被体验的日常</h2>
+        <p>亚洲一久久一久久一不追逐短暂的味觉刺激，而是围绕“时间”组织产品与体验：更长的醒茶时间、更慢的发酵周期、更稳定的供应链，让亚洲风味在不同城市保持同一份从容。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="no">01</div>
+          <h3>原叶为本</h3>
+          <p>坚持从亚洲核心产区直采原叶，按季节分批入库。每一批茶都记录采摘海拔、天气与焙火曲线，让风味可以被追溯，也可以被复刻。</p>
+        </article>
+        <article class="feature-card">
+          <div class="no">02</div>
+          <h3>手作有度</h3>
+          <p>手作不是玄学，而是可控的工艺。制茶师与调味师共同制定标准，在保留手工温度的同时，让每一罐产品的甜度、香气与回甘保持稳定。</p>
+        </article>
+        <article class="feature-card">
+          <div class="no">03</div>
+          <h3>城市为席</h3>
+          <p>我们把茶席搬进写字楼、书店与街角小店，用一杯茶的时间让人慢下来。亚洲一久久一久久一的门店更愿意被称作“城市里的半日茶室”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味选物 -->
+  <section id="selection" aria-labelledby="selection-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CURATED SELECTION</span>
+        <h2 id="selection-title">风味选物：从茶汤到餐桌的亚洲日常</h2>
+        <p>围绕原叶茶、佐茶点心与厨房好物三条线，我们挑选适合长期使用的产品。点击下方筛选，快速查看你感兴趣的风味方向。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="风味选物筛选">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="tea">原叶茶</button>
+        <button type="button" data-filter="snack">佐茶点心</button>
+        <button type="button" data-filter="home">厨房好物</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-cat="tea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=800&q=80" alt="亚洲一久久一久久一高山乌龙茶罐，旁边放着温润茶汤" loading="lazy" width="800" height="500"></div>
+          <div class="product-body">
+            <h3>高山乌龙 · 焙火款</h3>
+            <p>海拔一千六百米春茶，中足火慢焙三十六小时，汤色琥珀，尾韵带蜜。适合午后独自慢饮。</p>
+            <div class="product-meta"><span class="mini-tag">原叶茶</span><span class="price">¥168 / 100g</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="tea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80" alt="亚洲一久久一久久一冷泡茉莉绿茶，玻璃杯中透出清亮茶汤" loading="lazy" width="800" height="500"></div>
+          <div class="product-body">
+            <h3>冷泡茉莉 · 三段窨</h3>
+            <p>茉莉鲜花三段窨制，冷泡四小时释放清甜。无需加糖，也能喝到夏天的白花香气。</p>
+            <div class="product-meta"><span class="mini-tag">原叶茶</span><span class="price">¥98 / 12 袋</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="snack">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="亚洲一久久一久久一佐茶点心烘焙盘，摆着酥点与坚果" loading="lazy" width="800" height="500"></div>
+          <div class="product-body">
+            <h3>佐茶酥点 · 六味盒</h3>
+            <p>低糖配方，配茶不夺香。六款酥点分别对应不同的茶型，附一张搭配建议卡，适合作为伴手礼。</p>
+            <div class="product-meta"><span class="mini-tag">佐茶点心</span><span class="price">¥128 / 盒</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="snack">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="亚洲一久久一久久一慢烘坚果碗，坚果与茶具同框" loading="lazy" width="800" height="500"></div>
+          <div class="product-body">
+            <h3>慢烘坚果 · 海盐味</h3>
+            <p>低温慢烘十二小时，只用少量海盐调味。咬下去是清脆的谷物感，适合搭配浓香型乌龙。</p>
+            <div class="product-meta"><span class="mini-tag">佐茶点心</span><span class="price">¥58 / 220g</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="home">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80" alt="亚洲一久久一久久一粗陶茶壶，放在木质茶席上" loading="lazy" width="800" height="500"></div>
+          <div class="product-body">
+            <h3>粗陶急须壶</h3>
+            <p>手工拉坯，留釉自然。壶嘴角度经过多次调整，出汤利落不挂水，是日常泡茶的耐用器具。</p>
+            <div class="product-meta"><span class="mini-tag">厨房好物</span><span class="price">¥259 / 件</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="home">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="亚洲一久久一久久一咖啡与茶器组合，窗边自然光" loading="lazy" width="800" height="500"></div>
+          <div class="product-body">
+            <h3>晨间双饮套装</h3>
+            <p>一只滤杯、一只茶杯、一小罐原叶茶。为“先喝茶再出门”的早晨准备，简单，却足够完整。</p>
+            <div class="product-meta"><span class="mini-tag">厨房好物</span><span class="price">¥329 / 套</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的风味，换一个关键词试试，或浏览全部选物。</p>
+    </div>
+  </section>
+
+  <!-- 长久工艺 -->
+  <section id="craft" class="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CRAFT &amp; TIME</span>
+        <h2 id="craft-title">长久工艺，是亚洲一久久一久久一最慢的坚持</h2>
+        <p>从枝头到杯中，我们给自己设定了比行业更长的等待：让风味在时间里自然生成，而不是被添加剂催出来。</p>
+      </div>
+      <div class="craft-grid">
+        <div class="craft-figure">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="亚洲一久久一久久一制茶工作台，茶叶与烘焙器具整齐摆放" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <ul class="craft-list">
+            <li>
+              <span class="k">春</span>
+              <div><h3>采摘与萎凋</h3><p>只取当季一心二叶，日光萎凋与室内静置交替进行，让青气自然散去，为后续焙火留出空间。</p></div>
+            </li>
+            <li>
+              <span class="k">夏</span>
+              <div><h3>发酵与窨制</h3><p>控制温湿度进行缓慢发酵；花茶采用多段窨制，让花香一层层进入茶坯，而不是靠香精一次覆盖。</p></div>
+            </li>
+            <li>
+              <span class="k">秋</span>
+              <div><h3>焙火与静置</h3><p>中足火慢焙后至少静置三十天，让火气退去、汤感变得圆润，这也是许多老客每年复购的原因。</p></div>
+            </li>
+            <li>
+              <span class="k">冬</span>
+              <div><h3>品控与入库</h3><p>每批进行感官与理化双重检测，记录风味档案后小批量入库，确保你拿到手的每一罐都处于适饮期。</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>年工艺积累</span></div>
+        <div class="stat"><b>36</b><span>小时慢焙标准</span></div>
+        <div class="stat"><b>8</b><span>核心产区合作</span></div>
+        <div class="stat"><b>30+</b><span>天静置退火</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">OUR STORY</span>
+        <h2 id="story-title">从一间街角茶室，到亚洲一久久一久久一</h2>
+        <p>品牌最初只是城市里一间不到二十平方米的茶室，几张木桌、一只旧陶壶，和一群愿意坐下来喝完一杯茶的人。</p>
+      </div>
+      <div class="story-grid">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="亚洲一久久一久久一街角茶室内部，木质长桌与暖黄灯光" loading="lazy" width="900" height="675">
+        <div class="txt">
+          <p>十二年前，创始团队在亚洲几个产茶区之间来回走访，发现很多好茶因为缺乏稳定的表达方式，只能停留在产地。于是我们决定做一件很“慢”的事：把产地风味带回城市，用统一的标准重新讲述，让更多人愿意在日常里认真喝一杯茶。</p>
+          <p>亚洲一久久一久久一的名字来自团队的共识——好味道值得“一久再久”。我们不追求一夜爆红，而是把预算放在原料、工艺与门店体验上，用复购和口碑慢慢积累信任。</p>
+          <blockquote>“一杯茶最好的状态，是你喝完还愿意再泡一次。”——品牌主理人</blockquote>
+          <p>今天，品牌已从一间茶室扩展到原叶茶、佐茶点心与厨房好物三条产品线，并在多个城市开设小型茶空间。无论门店大小，我们保留同一件事：每一杯茶都由店员现泡，并附上一张风味卡，写清产地、工艺与冲泡建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌志 -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">JOURNAL</span>
+        <h2 id="journal-title">品牌志：关于风味、器物与城市生活的观察</h2>
+        <p>这里记录亚洲一久久一久久一的日常研究：一次产地走访、一场茶席复盘，或是一份关于“如何把茶泡得更好喝”的实用笔记。</p>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card">
+          <div class="news-date">2026 · 11 · 18</div>
+          <h3>为什么我们坚持三十天退火</h3>
+          <p>刚焙完的茶香气张扬，但汤感偏燥。静置一个月后，火气下沉，蜜香与回甘才会真正显露。这篇笔记记录了我们对比测试的过程与结论。</p>
+          <div class="actions">
+            <button type="button" class="like-btn" aria-pressed="false">♡ <span class="like-count">128</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+            <button type="button" class="copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 · 10 · 30</div>
+          <h3>城市茶席：在写字楼里留一张木桌</h3>
+          <p>我们把茶席搬进办公空间，用二十分钟的午休时间办一场小型品鉴。参与者说，那是他们一周里第一次真正放下手机。</p>
+          <div class="actions">
+            <button type="button" class="like-btn" aria-pressed="false">♡ <span class="like-count">96</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+            <button type="button" class="copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 · 09 · 12</div>
+          <h3>佐茶点心搭配指南：先清后浓</h3>
+          <p>搭配的原则不是甜配甜，而是让茶与点在口腔里互相托举。我们整理了六款酥点与三类茶型的组合建议，供你按心情挑选。</p>
+          <div class="actions">
+            <button type="button" class="like-btn" aria-pressed="false">♡ <span class="like-count">213</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+            <button type="button" class="copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于亚洲一久久一久久一的产品、配送与体验，这里整理了一些被问得最多的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">原叶茶收到后应该怎么保存？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议避光、密封、远离异味，存放于阴凉干燥处。乌龙茶可在开封后一个月内喝完风味最佳；绿茶与花茶建议冷藏，取用后及时密封回温。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何选择适合自己的茶？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果你刚开始喝茶，可以从冷泡茉莉或清香型乌龙入手，口感清甜、门槛低；如果喜欢浓郁回甘，推荐焙火款乌龙；佐餐或配点心时，浓香型更合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">门店茶席需要预约吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日常品饮无需预约；四人以上的茶席体验建议提前一天通过联系我们页面的表单预约，我们会根据人数与口味偏好准备茶单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否提供企业礼赠与定制？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提供。我们支持礼盒定制、风味卡文案定制与批量配送，起订量与交期可联系品牌顾问确认。亚洲一久久一久久一的企业客户多为设计、文化与科技团队。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contact-title">和我们一起，把一杯茶喝得久一点</h2>
+        <p>无论你是想了解产品、预约茶席，还是希望把亚洲一久久一久久一带进你的办公空间，都欢迎留下信息。我们会在一到两个工作日内回复。</p>
+        <button class="btn btn-primary" id="openContact" type="button">获取品牌手册与茶单</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand"><span class="dot" aria-hidden="true"></span>亚洲一久久一久久一</div>
+        <p>以长久之心，做日常之味。专注亚洲风味茶饮与生活好物，让每一次冲泡都值得等待。</p>
+      </div>
+      <div>
+        <h4>产品与服务</h4>
+        <ul>
+          <li><a href="#selection">原叶茶</a></li>
+          <li><a href="#selection">佐茶点心</a></li>
+          <li><a href="#selection">厨房好物</a></li>
+          <li><a href="#contact">企业定制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#philosophy">品牌理念</a></li>
+          <li><a href="#craft">长久工艺</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#journal">品牌志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亚洲一久久一久久一 品牌官网</span>
+      <span>保留所有权利 · 内容仅作品牌展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 联系弹窗 -->
+<div class="modal" id="contactModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="closeContact" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">获取品牌手册与茶单</h3>
+    <p>留下你的称呼与联系方式，品牌顾问会为你发送电子版手册与当季茶单。</p>
+    <label for="cName" style="font-size:.85rem;color:#4a5d63;">称呼</label>
+    <input type="text" id="cName" placeholder="怎么称呼你">
+    <label for="cContact" style="font-size:.85rem;color:#4a5d63;">邮箱或手机</label>
+    <input type="text" id="cContact" placeholder="example@brand.com">
+    <button class="btn btn-primary" id="submitContact" type="button" style="width:100%;justify-content:center;">提交</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "亚洲一久久一久久一",
+  "description": "亚洲一久久一久久一是专注亚洲风味茶饮与生活好物的品牌，提供原叶茶、佐茶点心与厨房好物。",
+  "slogan": "以长久之心，做日常之味",
+  "foundingDate": "2014",
+  "areaServed": "亚洲",
+  "knowsAbout": ["原叶茶", "慢焙工艺", "佐茶点心", "东方生活方式"],
+  "url": "https://www.example.com/"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = mainnav.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainnav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainnav.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 风味筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-bar button');
+  var products = document.querySelectorAll('#productGrid .product-card');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase() + ' ' + (card.querySelector('img').alt || '').toLowerCase();
+      var catOk = currentFilter === 'all' || cat === currentFilter;
+      var textOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    applyFilter();
+    if(q){ showToast('已为你筛选包含“' + q + '”的风味选物'); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('#newsGrid .news-card').forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var copyBtn = card.querySelector('.copy-btn');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+        likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        var countEl = likeBtn.querySelector('.like-count');
+        var n = parseInt(countEl.textContent, 10) || 0;
+        countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+        likeBtn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+        showToast(liked ? '已点赞这篇文章' : '已取消点赞');
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，稍后可在个人中心查看' : '已取消收藏');
+      });
+    }
+
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var title = card.querySelector('h3').textContent;
+        var link = window.location.href.split('#')[0] + '#journal';
+        var text = title + ' ' + link;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){
+            showToast('链接已复制到剪贴板');
+          }).catch(function(){
+            showToast('复制失败，请手动复制地址');
+          });
+        }else{
+          showToast('链接已生成：' + link);
+        }
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 联系弹窗 */
+  var contactModal = document.getElementById('contactModal');
+  var openContact = document.getElementById('openContact');
+  var closeContact = document.getElementById('closeContact');
+  var submitContact = document.getElementById('submitContact');
+
+  function openModal(){
+    contactModal.classList.add('show');
+    contactModal.setAttribute('aria-hidden','false');
+    document.getElementById('cName').focus();
+  }
+  function closeModal(){
+    contactModal.classList.remove('show');
+    contactModal.setAttribute('aria-hidden','true');
+  }
+  openContact.addEventListener('click', openModal);
+  closeContact.addEventListener('click', closeModal);
+  contactModal.addEventListener('click', function(e){
+    if(e.target === contactModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && contactModal.classList.contains('show')) closeModal();
+  });
+  submitContact.addEventListener('click', function(){
+    var name = document.getElementById('cName').value.trim();
+    var contact = document.getElementById('cContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('提交成功，品牌顾问会尽快联系你');
+    document.getElementById('cName').value = '';
+    document.getElementById('cContact').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
